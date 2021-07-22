@@ -45,3 +45,25 @@ int main(){
 C语言中文网↙
 6↙
 C语言中文网已经成立6年了！
+
+***
+在 main() 函数中声明命名空间 std，它的作用范围就位于 main() 函数内部，如果在其他函数中又用到了 std，就需要重新声明.
+```cpp
+#include <iostream>
+
+void func(){
+    //必须重新声明
+    using namespace std;
+    cout<<"http://c.biancheng.net"<<endl;
+}
+
+int main(){
+    //声明命名空间std
+    using namespace std;
+   
+    cout<<"C语言中文网"<<endl;
+    func();
+
+    return 0;
+}
+```
