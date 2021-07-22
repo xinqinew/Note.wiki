@@ -67,3 +67,20 @@ int main(){
     return 0;
 }
 ```
+
+***
+如果希望在所有函数中都使用命名空间 std，可以将它声明在全局范围中
+```cpp
+
+#include <iostream>
+//声明命名空间std
+using namespace std;
+void func(){
+    cout<<"http://c.biancheng.net"<<endl;
+}
+int main(){
+    cout<<"C语言中文网"<<endl;
+    func();
+    return 0;
+}
+```
