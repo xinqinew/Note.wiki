@@ -6,6 +6,9 @@ int main(){
     return 0;
 }
 ```
+
+***
+
 * 不使用命名空间 std：
 ```cpp
 #include <cstdio>
@@ -14,6 +17,10 @@ int main(){
     return 0;
 }
 ```
+
+***
+
+* 演示了如何使用 C++ 库进行输入输出：
 ```cpp
 #include <iostream>
 #include <string>
@@ -34,3 +41,7 @@ int main(){
     return 0;
 }
 ```
+运行结果：
+C语言中文网
+6
+C语言中文网已经成立6年了！
