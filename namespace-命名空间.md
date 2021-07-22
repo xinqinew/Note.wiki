@@ -30,3 +30,8 @@ fp = fopen("one.txt", "r");  //使用小李定义的变量 fp
 Han :: fp = fopen("two.txt", "rb+");  //使用小韩定义的变量 fp
 ```
 
+```cpp
+using namespace Li;
+fp = fopen("one.txt", "r");  //使用小李定义的变量 fp
+Han::fp = fopen("two.txt", "rb+");  //使用小韩定义的变量 fp
+```
