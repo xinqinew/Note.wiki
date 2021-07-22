@@ -41,7 +41,7 @@ int main(){
 
 ```
 
-> 运行结果：  
+运行结果：  
 > Please input an int number and a float number:  
 > 8 7.4↙  
 > The int number is x= 8  
