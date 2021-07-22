@@ -16,10 +16,10 @@ int main(){
 }
 ```
 
-运行结果如下（↙表示按下回车键）：
-Please input an int number:
-8↙
-The int number is x= 8
-Please input a float number:
-7.4↙
-The float number is y= 7.4
+运行结果如下（↙表示按下回车键）：  
+Please input an int number:  
+8↙  
+The int number is x= 8  
+Please input a float number:  
+7.4↙  
+The float number is y= 7.4  
